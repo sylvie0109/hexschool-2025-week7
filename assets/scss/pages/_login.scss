@@ -1,15 +1,19 @@
 .auth-section{
     background-image: url(/assets/images/login-bg.png);
-    
     background-size: cover;
-    
     border-radius: 12px;
     
 }
 
 .auth-toggle li{
     width: 50%;
+    color: $neutral-900;
+    border-bottom: 2px solid $neutral-900;
     
+}
+.used{
+    color: $neutral-900;
+    border-bottom: 2px solid $neutral-900;
 }
 
 .social-login li{
